@@ -1,6 +1,6 @@
 ---
 title: "Nakasendo - Red Team Lab Walkthrough"
-date: 2026-06-11 00:00:00 +0000
+date: 2026-11-28 00:00:00 +0000
 categories:
   - Walkthrough
   - RedTeam
