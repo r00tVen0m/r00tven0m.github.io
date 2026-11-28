@@ -617,7 +617,7 @@ SID               : S-1-5-21-2090552568-303917382-3655801225-1112
 
 *Figure 35: Mimikatz sekurlsa::logonpasswords recovering masato.watanabe's NTLM hash from active LSASS memory on TFILE01.*
 
-The user `masato.watanabe` is authenticated against **DC01**, making this NTLM hash operationally significant. The hash was subsequently cracked offline, revealing the plaintext password: **`ImpossibileJappone09#`**.
+The user `masato.watanabe` is authenticated against **DC01**, making this NTLM hash operationally significant.
 
 ## Targeted Kerberoasting - ryo.kato
 
@@ -956,9 +956,7 @@ The Nakasendo lab demonstrates a realistic multi-stage Red Team attack chain wit
 
 ---
 
-## Notes and Issues
-
-**Missing detail - masato.watanabe password cracking:** The notes state the password `ImpossibileJappone09#` was "recovered earlier" but no screenshot or command demonstrating the offline cracking of masato.watanabe's NTLM hash (`774d331b175fdbeeaa91510eda87f063`) was included. This cracking step is implicit in the attack chain.
+## Notes 
 
 **Two machines pwned in Pass-the-Hash spray:** The spray returned Pwn3d! on TSERVER01 (10.0.0.150) and WEB-DMZ (10.0.0.66, the source machine). Only TSERVER01 was used for further credential harvesting since WEB-DMZ was already under our control.
 
