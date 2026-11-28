@@ -4,14 +4,17 @@ date: 2026-06-11 00:00:00 +0000
 categories:
   - Walkthrough
   - RedTeam
-  - HackTheBox
+  - Ronin66
 tags:
   - Active Directory
   - Kerberos
   - Lateral Movement
   - Privilege Escalation
   - C2
+image:
+  path: /assets/img/posts/walkthrough/Ronin66/Nakasendo/logo.jpg
 ---
+
 
 # Overview
 
