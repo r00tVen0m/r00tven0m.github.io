@@ -36,7 +36,7 @@ TLEGACY's machine account hash is extracted and used to abuse its **Constrained 
 
 ### Starting the Lab and Obtaining the ZIP Archive
 
-The lab was started via the Hack The Box Discord bot using the `#start` command. **RoninBot** responded with a file attachment: `TOKYO_devolution.zip` (4.45 KB), which serves as the engagement's entry point. The lab details confirm the initial entry vector is through this archive, with the target machine assigned IP `10.10.10.66`.
+The lab was started via the Ronin66 Discord bot using the `#start` command. **RoninBot** responded with a file attachment: `TOKYO_devolution.zip` (4.45 KB), which serves as the engagement's entry point. The lab details confirm the initial entry vector is through this archive, with the target machine assigned IP `10.10.10.66`.
 
 [![](/assets/img/posts/walkthrough/Ronin66/Nakasendo/1.png)](https://r00tven0m.github.io/)
 
